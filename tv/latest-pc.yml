@@ -1,8 +1,8 @@
-version: 1.4.4
+version: 1.4.5
 files:
-  - url: SofazaoTV-Setup.1.4.4.exe
-    sha512: 3I68Jm32jZuzI9is5bpipo9kByA66Uqt5vg9St9aEgG6eq4yk4t+eoCf0sDdqm7/QVx9bWpOPdVnToUqjM9BLg==
-    size: 122298698
-path: SofazaoTV-Setup.1.4.4.exe
-sha512: 3I68Jm32jZuzI9is5bpipo9kByA66Uqt5vg9St9aEgG6eq4yk4t+eoCf0sDdqm7/QVx9bWpOPdVnToUqjM9BLg==
-releaseDate: '2027-01-01T19:50:38.896Z'
+  - url: SofazaoTV-Setup.1.4.5.exe
+    sha512: EA6ehKqG3LJbSdzntaETp6JGUvxO5o88tJE5u19iFJlZz6mGcufhy2AiyliXGUXL+NLMjsMIq6rDhX6RZoHSHw==
+    size: 122298870
+path: SofazaoTV-Setup.1.4.5.exe
+sha512: EA6ehKqG3LJbSdzntaETp6JGUvxO5o88tJE5u19iFJlZz6mGcufhy2AiyliXGUXL+NLMjsMIq6rDhX6RZoHSHw==
+releaseDate: '2027-01-01T21:12:13.505Z'
