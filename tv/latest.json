@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.3.0.wgt",
-  "notes": "Versão 1.3.0: app bem mais leve e rápido (grade de canais sem recriar tela, fileiras com 12 capas na TV, sem blur, troca de canal e teclado da busca instantâneos)."
+  "version": "1.4.0",
+  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.0.wgt",
+  "notes": "Versão 1.4.0 (TV): palco 1920x1080 escalado, navegação do controle como no handoff (rolagem só dos listas), botão Buscar na barra lateral, foco cai no Assistir ao abrir filme/série, filme retoma de onde parou, canais ao vivo sem cair/sintonizar, capas leves."
 }
