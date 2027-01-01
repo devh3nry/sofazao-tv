@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.1.wgt",
-  "notes": "Versão 1.4.1: linha Coleção Dexter com as 4 séries (Dexter, New Blood, Pecado Original, Ressurreição)."
+  "version": "1.4.2",
+  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.2.wgt",
+  "notes": "Versão 1.4.2 (TV): busca usa o teclado nativo da TV (sem teclado próprio), modal e busca acima da barra lateral (centralizados), e o Voltar fecha a busca."
 }
