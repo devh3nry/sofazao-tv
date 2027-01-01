@@ -1,8 +1,8 @@
-version: 1.2.1
+version: 1.2.2
 files:
-  - url: SofazaoTV-Setup.1.2.1.exe
-    sha512: gZATmlIM/v9JHpnSsacUg+zANz8MAeZJr/eylcSlspY2sVKPbY0iCLtj9tC4ooUvJdWYE+tneVQlQB9tbzaZXw==
-    size: 122187667
-path: SofazaoTV-Setup.1.2.1.exe
-sha512: gZATmlIM/v9JHpnSsacUg+zANz8MAeZJr/eylcSlspY2sVKPbY0iCLtj9tC4ooUvJdWYE+tneVQlQB9tbzaZXw==
-releaseDate: '2027-01-01T02:04:57.307Z'
+  - url: SofazaoTV-Setup.1.2.2.exe
+    sha512: nt8rmL/Fi1f7CNyX8b8UKlMQEf1SpYxhHm+gxpknMnp2xAaBRCx9c5OKBVWpYhLFmhfyFGPwZB3wmuKwhKMi1A==
+    size: 122187862
+path: SofazaoTV-Setup.1.2.2.exe
+sha512: nt8rmL/Fi1f7CNyX8b8UKlMQEf1SpYxhHm+gxpknMnp2xAaBRCx9c5OKBVWpYhLFmhfyFGPwZB3wmuKwhKMi1A==
+releaseDate: '2027-01-01T02:31:45.104Z'
