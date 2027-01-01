@@ -1,5 +1,5 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.2.2.wgt",
-  "notes": "Versão 1.2.2 (TV): letras e menus maiores, e o volume saiu do player — o volume agora é só o da própria TV."
+  "version": "1.2.3",
+  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.2.3.wgt",
+  "notes": "Versão 1.2.3 (TV): fonte embutida (sem depender de internet), teclado na tela na busca, CH+/CH- trocam de canal, atalhos Flamengo/Jornal/Novela no Início, Voltar fecha o app no Início, capas mais leves."
 }
