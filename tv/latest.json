@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.0.wgt",
-  "notes": "Versão 1.4.0 (TV): palco 1920x1080 escalado, navegação do controle como no handoff (rolagem só dos listas), botão Buscar na barra lateral, foco cai no Assistir ao abrir filme/série, filme retoma de onde parou, canais ao vivo sem cair/sintonizar, capas leves."
+  "version": "1.4.1",
+  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.1.wgt",
+  "notes": "Versão 1.4.1: linha Coleção Dexter com as 4 séries (Dexter, New Blood, Pecado Original, Ressurreição)."
 }
