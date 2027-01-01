@@ -1,5 +1,5 @@
 {
-  "version": "1.4.5",
-  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.5.wgt",
-  "notes": "Versão 1.4.5: canais ao vivo estáveis (reconexão silenciosa do TS em vez de recarregar o player), buffer maior e sem 'sintonizando' no meio do canal."
+  "version": "1.4.6",
+  "url": "https://github.com/devh3nry/sofazao-tv/releases/latest/download/SofazaoTV-1.4.6.wgt",
+  "notes": "Versão 1.4.6: canais ao vivo sem cortes — o app troca de conexão antes do corte do servidor e emenda o vídeo sem pausar nem mostrar 'Sintonizando'."
 }
